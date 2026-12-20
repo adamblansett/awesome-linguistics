@@ -54,6 +54,7 @@ A curated list of anything remotely related to linguistics, sorted in alphabetic
 * [Falko](https://www.linguistik.hu-berlin.de/de/institut/professuren/korpuslinguistik/forschung/falko)
 * [Litkey](https://www.linguistics.ruhr-uni-bochum.de/litkeycorpus/)
 * [OpinionSpam](https://github.com/hdaSprachtechnologie/OpinionSpam)
+* [Divinari Language Resources](https://github.com/Divinari/divinari-language-resources) - CC-BY-4.0 open linguistic scaffolds for 129 languages (including 37 Philippine and 15 Indigenous Americas languages) and 35 normalized writing-system stroke specifications.
 
 ### Resources
 * [Low Resource Languages](https://github.com/RIchardLitt/low-resource-languages) - A list of resources for conservation, development, and documentation of low resource (human) languages.
